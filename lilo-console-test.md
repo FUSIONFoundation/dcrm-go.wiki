@@ -1,5 +1,7 @@
 # LILO console test
 
+Run the dcrm client `gdcrm --networkid 40410 console` first, creat new account, get some test coin from [faucet](https://faucet.dcrm.network/), then user can test the lockin and lockout as follows.
+
 ## 1. lilo.dcrmReqAddr
 
 Request dcrm address with cointype.
