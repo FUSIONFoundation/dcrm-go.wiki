@@ -3,7 +3,7 @@
 
 The `dcrm CLI` executable `gdcrm` has a JavaScript console, which can be started with the `console` or `attach` subcommand. The `console` subcommands starts the gdcrm node and then opens the console. The `attach` subcommand will not start the gdcrm node but instead tries to open the console on a running gdcrm node.
 
-    $ gdcrm console
+    $ gdcrm --networkid 40410 console
 
 The attach node accepts an endpoint in case the gdcrm node is running with a non default ipc endpoint or you would like to connect over the rpc interface.
 
@@ -15,7 +15,7 @@ Note that by default the gdcrm node doesn't start the http and weboscket service
 
 If you need log information, start with:
 
-    $ gdcrm --verbosity 5 console 2>> /tmp/fsn.log
+    $ gdcrm --verbosity 5 console 2>> /tmp/dcrm.log
 
 Otherwise mute your logs, so that it does not pollute your console:
 
@@ -105,3 +105,7 @@ Account #1: {8DEc6a2D8697c2110FCA3A5c953b5d046f6366De} keystore:///tmp/mykeystor
 ```
 
 to list your accounts in order of creation. 
+
+### Test the lockin and lockout
+
+Visit: [[lilo-console-test]]
